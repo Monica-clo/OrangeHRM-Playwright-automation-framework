@@ -1,0 +1,2 @@
+INFO     orangehrm.api.ReqRes:base_client.py:140 ReqRes -> POST https://reqres.in/api/login params=- body={"email": "eve.holt@reqres.in", "password": "cityslicka"}
+ERROR    orangehrm.api.ReqRes:base_client.py:162 ReqRes quota exceeded - not retrying: You've hit the anonymous demo limit of 40 requests/day from this IP. | Resets in 8h 36m | Get a free API key: https://app.reqres.in/sign-up?source=demo_rate_limit&utm_source=reqres_api&utm_medium=json&utm_campaign=demo_rate_limit

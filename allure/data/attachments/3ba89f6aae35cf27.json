@@ -1,0 +1,43 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://reqres.in/api/login",
+    "body": {
+      "email": "eve.holt@reqres.in"
+    }
+  },
+  "response": {
+    "status": 429,
+    "elapsed_ms": 189,
+    "body": {
+      "error": "rate_limit_exceeded",
+      "message": "You've hit the anonymous demo limit of 40 requests/day from this IP.",
+      "signup": {
+        "message": "Create a free account for a higher daily limit, your own API key, persistent collections, and auth.",
+        "url": "https://app.reqres.in/sign-up?source=demo_rate_limit&utm_source=reqres_api&utm_medium=json&utm_campaign=demo_rate_limit"
+      },
+      "upgrade": {
+        "message": "Running this in CI or for work? Lite ($5/month) gives you your own key with 10,000 requests/day and a commercial-use licence.",
+        "url": "https://app.reqres.in/?plan=lite&source=demo_rate_limit_anon&utm_source=reqres_api&utm_medium=json&utm_campaign=demo_rate_limit"
+      },
+      "limit": 40,
+      "remaining": 0,
+      "reset_at": 1796860800,
+      "resets_in": "8h 36m",
+      "reset_explanation": "Limits reset daily at midnight UTC",
+      "_meta": {
+        "powered_by": "ReqRes",
+        "docs_url": "https://reqres.in/docs",
+        "upgrade_url": "https://app.reqres.in/upgrade",
+        "example_url": "https://reqres.in/docs#example-app",
+        "variant": "v1_a",
+        "message": "Rate limited to keep ReqRes free. Projects unlock higher limits + logs.",
+        "cta": {
+          "label": "Upgrade",
+          "url": "https://app.reqres.in/upgrade"
+        },
+        "context": "rate_limited"
+      }
+    }
+  }
+}
